@@ -45,7 +45,7 @@ Note that these functions must be registered to work inside of templates. The re
 
 [constant.go](https://github.com/APTrust/registry/blob/master/constants/constants.go){target=_blank} defines a number of constants used througout the app. This is to avoid having the app littered with mistyped strings or strings whose cases don't match. The constants' names are descriptive enough to tell you what they mean.
 
-[permissions.go](https://github.com/APTrust/registry/blob/master/constants/permissions.go){target=_blank} defines permissions and which roles they are assigned to. See the [Authorization](security/authorization) page for details on how permissions are applied.
+[permissions.go](https://github.com/APTrust/registry/blob/master/constants/permissions.go){target=_blank} defines permissions and which roles they are assigned to. See the [Authorization](security/authorization.md) page for details on how permissions are applied.
 
 ## The Configuration Object
 
@@ -92,7 +92,7 @@ Each piece of middleware touches every request *before* the registered request h
 |[authorize.go](https://github.com/APTrust/registry/blob/master/middleware/authorize.go){target=_blank}| Ensures the user is authorized to perform the current request. This component depends on the [authorization_map.go](https://github.com/APTrust/registry/blob/master/middleware/authorization_map.go){target=_blank} and [resource_authorization.go](https://github.com/APTrust/registry/blob/master/middleware/resource_authorization.go){target=_blank} files in the middleware directory, as well as the [permissions.go](https://github.com/APTrust/registry/blob/master/constants/permissions.go){target=_blank} file in the constants directory. |
 |[csrf.go](https://github.com/APTrust/registry/blob/master/middleware/csrf.go){target=_blank}| This ensures that CSRF tokens are present and valid for all POST and PUT requests. |
 
-See the [Security Overview](security) for info on how security checks fit into the request lifecycle.
+See the [Security Overview](security/index.md) for info on how security checks fit into the request lifecycle.
 
 ## The Request Object
 
